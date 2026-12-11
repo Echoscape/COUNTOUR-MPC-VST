@@ -1,0 +1,553 @@
+{
+ "kit": {
+  "theme": "mpc-red",
+  "accent": "ff40e0d0"
+ },
+ "qlinkGroups": "rows",
+ "pages": [
+  {
+   "name": "MODS A",
+   "controls": [
+    {
+     "param": "Volume On",
+     "widget": "switch"
+    },
+    {
+     "param": "Volume Mix",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "Time On",
+     "widget": "switch"
+    },
+    {
+     "param": "Time Mix",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "Filter On",
+     "widget": "switch"
+    },
+    {
+     "param": "Filter Mix",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "Pan On",
+     "widget": "switch"
+    },
+    {
+     "param": "Pan Mix",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "Width On",
+     "widget": "switch"
+    },
+    {
+     "param": "Width Mix",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "Drive On",
+     "widget": "switch"
+    },
+    {
+     "param": "Drive Mix",
+     "widget": "knob",
+     "polarity": "unipolar"
+    }
+   ]
+  },
+  {
+   "name": "MODS B",
+   "controls": [
+    {
+     "param": "Crush On",
+     "widget": "switch"
+    },
+    {
+     "param": "Crush Mix",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "Liquid On",
+     "widget": "switch"
+    },
+    {
+     "param": "Liquid Mix",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "Noise On",
+     "widget": "switch"
+    },
+    {
+     "param": "Noise Mix",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "Reverb On",
+     "widget": "switch"
+    },
+    {
+     "param": "Reverb Mix",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "Pitch On",
+     "widget": "switch"
+    },
+    {
+     "param": "Pitch Mix",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "Dynamics On",
+     "widget": "switch"
+    },
+    {
+     "param": "Dynamics Mix",
+     "widget": "knob",
+     "polarity": "unipolar"
+    }
+   ]
+  },
+  {
+   "name": "SHAPE",
+   "controls": [
+    {
+     "param": "Edit Module",
+     "widget": "knob",
+     "overlay": "menu"
+    },
+    {
+     "param": "Edit Band",
+     "widget": "knob",
+     "overlay": "menu"
+    },
+    {
+     "param": "Edit Section",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "Length",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "Speed",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "Sync",
+     "widget": "knob",
+     "overlay": "menu"
+    },
+    {
+     "param": "Trigger",
+     "widget": "knob",
+     "overlay": "menu"
+    },
+    {
+     "param": "Trig Source",
+     "widget": "knob",
+     "overlay": "menu"
+    },
+    {
+     "param": "Smooth",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "Band Mix",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "Node Shape",
+     "widget": "knob",
+     "overlay": "menu"
+    },
+    {
+     "param": "Wave",
+     "widget": "knob",
+     "overlay": "menu"
+    },
+    {
+     "param": "Low Split",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "High Split",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "Master Mix",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "Output",
+     "widget": "knob",
+     "polarity": "unipolar"
+    }
+   ]
+  },
+  {
+   "name": "NODES",
+   "controls": [
+    {
+     "param": "Node 1",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "Node 2",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "Node 3",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "Node 4",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "Node 5",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "Node 6",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "Node 7",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "Node 8",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "Node 9",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "Node 10",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "Node 11",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "Node 12",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "Node 13",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "Node 14",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "Node 15",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "Node 16",
+     "widget": "knob",
+     "polarity": "unipolar"
+    }
+   ]
+  },
+  {
+   "name": "ENV",
+   "controls": [
+    {
+     "param": "Env On",
+     "widget": "switch"
+    },
+    {
+     "param": "Env Mode",
+     "widget": "knob",
+     "overlay": "menu"
+    },
+    {
+     "param": "Env Amount",
+     "widget": "knob",
+     "polarity": "bipolar"
+    },
+    {
+     "param": "Env Threshold",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "Env Attack",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "Env Release",
+     "widget": "knob",
+     "polarity": "unipolar"
+    }
+   ]
+  },
+  {
+   "name": "FILTER",
+   "controls": [
+    {
+     "param": "Filter Type",
+     "widget": "knob",
+     "overlay": "menu"
+    },
+    {
+     "param": "Filter Drive",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "Filter Stereo",
+     "widget": "knob",
+     "polarity": "bipolar"
+    }
+   ]
+  },
+  {
+   "name": "DRIVE",
+   "controls": [
+    {
+     "param": "Drive Style",
+     "widget": "knob",
+     "overlay": "menu"
+    },
+    {
+     "param": "Drive In",
+     "widget": "knob",
+     "polarity": "bipolar"
+    },
+    {
+     "param": "Drive Out",
+     "widget": "knob",
+     "polarity": "bipolar"
+    },
+    {
+     "param": "Drive Tone",
+     "widget": "knob",
+     "polarity": "bipolar"
+    }
+   ]
+  },
+  {
+   "name": "CRUSH",
+   "controls": [
+    {
+     "param": "Crush Treble",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "Crush Jitter",
+     "widget": "knob",
+     "polarity": "unipolar"
+    }
+   ]
+  },
+  {
+   "name": "LIQUID",
+   "controls": [
+    {
+     "param": "Liquid Type",
+     "widget": "knob",
+     "overlay": "menu"
+    },
+    {
+     "param": "Liquid Mode",
+     "widget": "knob",
+     "overlay": "menu"
+    },
+    {
+     "param": "Liquid Stages",
+     "widget": "knob",
+     "overlay": "menu"
+    },
+    {
+     "param": "Liquid Stereo",
+     "widget": "knob",
+     "polarity": "bipolar"
+    }
+   ]
+  },
+  {
+   "name": "MORE",
+   "controls": [
+    {
+     "param": "Pan Mode",
+     "widget": "knob",
+     "overlay": "menu"
+    },
+    {
+     "param": "Haas Mix",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "Haas Time",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "Volume Gain",
+     "widget": "knob",
+     "polarity": "bipolar"
+    },
+    {
+     "param": "Width Gain",
+     "widget": "knob",
+     "polarity": "bipolar"
+    },
+    {
+     "param": "Time Range",
+     "widget": "knob",
+     "overlay": "menu"
+    },
+    {
+     "param": "Pitch Grain",
+     "widget": "knob",
+     "polarity": "unipolar"
+    }
+   ]
+  },
+  {
+   "name": "NOISE",
+   "controls": [
+    {
+     "param": "Noise Type",
+     "widget": "knob",
+     "overlay": "menu"
+    },
+    {
+     "param": "Noise Level",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "Noise HP",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "Noise LP",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "Noise Mono",
+     "widget": "switch"
+    }
+   ]
+  },
+  {
+   "name": "REVERB",
+   "controls": [
+    {
+     "param": "Reverb Type",
+     "widget": "knob",
+     "overlay": "menu"
+    },
+    {
+     "param": "Reverb Decay",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "Reverb Pre",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "Reverb Size",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "Reverb Width",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "Reverb Gate",
+     "widget": "switch"
+    }
+   ]
+  },
+  {
+   "name": "PRESET",
+   "controls": [
+    {
+     "param": "Bank",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "Preset",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "Save Preset",
+     "widget": "switch"
+    },
+    {
+     "param": "Master Mix",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "Output",
+     "widget": "knob",
+     "polarity": "unipolar"
+    }
+   ]
+  }
+ ],
+ "style": {
+  "background": "ff090d1c",
+  "text": "ffe8f0ff",
+  "muted": "ff7890b0"
+ }
+}

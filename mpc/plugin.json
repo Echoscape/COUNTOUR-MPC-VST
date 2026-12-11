@@ -1,0 +1,17 @@
+{
+  "name": "Contour",
+  "manufacturer": "ECHOSCAPE",
+  "version": "1.0.0",
+  "format": "vst2",
+  "kind": "effect",
+  "uid": "ECct",
+  "numInputs": 2,
+  "numOutputs": 2,
+  "category": "Effect",
+  "file32": "VST/contour-arm32.so",
+  "file64": "VST/contour-arm64.so",
+  "description": "Contour: multi-band curve shaper. Draw curves that move volume, time, filter, pan, width, drive, crush, liquid, noise, reverb, pitch and dynamics in time with the beat. Loads ShaperBox 3 presets (.fst/.fxp) from the MPC drive.",
+  "author": "ECHOSCAPE",
+  "url": "https://www.thumpermusic.us/",
+  "license": "MIT"
+}
